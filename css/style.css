@@ -1634,6 +1634,10 @@ input[type="radio"] .styled:checked+label::after {
      padding-bottom: 35px;
      padding-top: 25px;
 }
+.custom-style1 {
+     font-size: 61px;
+     color: #0adef8;
+}
 .white {
      color: #fff;
 }
