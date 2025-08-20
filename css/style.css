@@ -2276,3 +2276,24 @@ ul.location_icon span {
 }
 
 /** slider arrow **/
+/* Personnalisation du nom du site */
+.site-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 64px;
+  font-weight: 700;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+  line-height: 1.2;
+}
+
+/* Personnalisation du slogan */
+.site-slogan {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: #f0f0f0;
+  text-align: center;
+  margin-top: 10px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
