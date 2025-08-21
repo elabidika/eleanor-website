@@ -2297,9 +2297,9 @@ ul.location_icon span {
   margin-top: 10px;
   text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
 }
-/* === Icônes Réseaux Sociaux === */
+/* === Icônes Réseaux Sociaux — Version Élégante === */
 .contact-social {
-  margin-top: 15px;
+  margin-top: 20px;
 }
 
 .social-link {
@@ -2307,18 +2307,19 @@ ul.location_icon span {
   align-items: center;
   text-decoration: none;
   font-family: 'Cormorant Garamond', serif;
-  font-size: 16px;
-  color: #3b5998;
-  margin: 8px 0;
+  font-size: 20px; /* Texte plus grand */
+  color: #ffffff; /* Texte en blanc */
+  margin: 12px 0;
   transition: color 0.3s ease;
 }
 
 .social-link:hover {
-  color: #1d2d50;
+  color: #dcdcdc; /* Blanc légèrement gris au survol */
 }
 
 .social-icon {
-  width: 24px;
-  height: 24px;
-  margin-right: 8px;
+  width: 32px; /* Icône plus grande */
+  height: 32px;
+  margin-right: 10px;
 }
+
