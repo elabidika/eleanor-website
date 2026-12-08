@@ -2322,4 +2322,80 @@ ul.location_icon span {
   height: 32px;
   margin-right: 10px;
 }
+/* VERSION MOBILE ELEANOR */
+
+@media screen and (max-width:768px){
+
+.logo img{
+max-width:140px;
+height:auto;
+}
+
+.banner-main .text-bg h1{
+font-size:42px !important;
+line-height:50px !important;
+}
+
+.custom-style1{
+font-size:22px !important;
+}
+
+.titlepage h2{
+font-size:28px !important;
+line-height:34px !important;
+}
+
+.titlepage h2::before,
+.titlepage h2::after{
+display:none;
+}
+
+.header_information{
+position:relative;
+top:0;
+height:auto;
+padding:10px;
+max-width:100%;
+}
+
+.header_information ul li{
+display:block;
+padding:5px 0;
+text-align:center;
+}
+
+.traveling-box,
+.blog-box,
+.about-box{
+margin-bottom:30px;
+}
+
+.palne-img-area{
+display:none;
+}
+
+.about .about-box p{
+padding:20px;
+font-size:15px;
+line-height:28px;
+}
+
+.about .about-box p span{
+padding-right:0;
+}
+
+.london-img img,
+.London-img img,
+.item img,
+.blog-box img{
+width:100%;
+height:auto;
+}
+
+.footer .Follow{
+margin-bottom:20px;
+text-align:center;
+}
+
+}
 
