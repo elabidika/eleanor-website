@@ -1,20 +1,4 @@
-name: deploy
+name: Désactivé
 
-on: [push]
-
-jobs:
-  deploy:
-    runs-on: ubuntu-latest
-    steps:
-    - uses: actions/checkout@v3
-    - uses: Dylan700/sftp-upload-action@latest
-      with:
-        server: ${{ secrets.SERVER_URL }}
-        username: ${{ secrets.USERNAME }}
-        password: ${{ secrets.PASSWORD }}
-        port: 22
-        uploads: |
-          ./ => /home/eleanor/www/
-        ignore: |
-          *.git
-          */**/*git*
+on:
+  workflow_dispatch:
