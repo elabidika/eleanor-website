@@ -2450,27 +2450,4 @@ height:auto;
 .footer .Follow{
 margin-bottom:20px;
 text-align:center;
-}/* LOGO PREMIUM */
-
-.logo img{
-    width:180px;
-    height:auto;
-    filter: brightness(1.35) contrast(1.15);
-}
-
-@media screen and (max-width:768px){
-
-.logo img{
-    width:200px !important;
-    height:auto;
-    filter: brightness(1.45) contrast(1.20);
-}.logo img{
-    width:220px !important;
-    height:auto;
-    filter:brightness(1.4);
-}
-.logo img{
-    background:rgba(255,255,255,0.12);
-    padding:8px;
-    border-radius:12px;
 }
