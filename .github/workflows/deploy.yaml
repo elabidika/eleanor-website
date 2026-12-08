@@ -2,3 +2,10 @@ name: Désactivé
 
 on:
   workflow_dispatch:
+
+jobs:
+  stop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Workflow désactivé
+        run: echo "Workflow désactivé"
