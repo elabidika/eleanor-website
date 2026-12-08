@@ -458,7 +458,8 @@ a.readmore_bt {
 .logo {
      float: left;
      position: relative;
-     top: -22px;
+     top: -10px;
+     width: 280px !important;
 }
 
 nav.main-menu {
@@ -2378,9 +2379,12 @@ ul.location_icon span {
 @media screen and (max-width:768px){
 
 .logo img{
-max-width:140px;
-height:auto;
+     width:100% !important;
+     max-width:280px !important;
+     height:auto !important;
+     filter:brightness(1.5) contrast(1.2) !important;
 }
+
 
 .banner-main .text-bg h1{
 font-size:42px !important;
