@@ -2452,3 +2452,19 @@ height:auto;
 margin-bottom:20px;
 text-align:center;
 }
+/* LOGO ELEANOR */
+
+.logo img{
+    width:320px !important;
+    height:auto !important;
+    display:block;
+}
+
+@media screen and (max-width:768px){
+
+.logo img{
+    width:180px !important;
+    height:auto !important;
+}
+
+}
