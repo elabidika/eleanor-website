@@ -1775,7 +1775,7 @@ input[type="radio"] .styled:checked+label::after {
      display: inline-block;
      padding: 60px 25px;
      border-left: 15px solid #D4AF37;
-     border-right: 15px solid #D4AF37
+     border-right: 15px solid #D4AF37;
      border-radius: 5px;
      -webkit-box-sizing: border-box;
      -moz-box-sizing: border-box;
